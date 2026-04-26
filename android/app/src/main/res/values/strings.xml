@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">MikroBox</string>
+    <string name="title_activity_main">MikroBox</string>
+    <string name="package_name">com.divad33.mikrobox</string>
+    <string name="custom_url_scheme">com.divad33.mikrobox</string>
+</resources>
